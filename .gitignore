@@ -1,0 +1,22 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+
+# Secrets & local env files
+.env
+.env.*
+
+# Office temporary lock files
+~$*.xlsx
+~$*.docx
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

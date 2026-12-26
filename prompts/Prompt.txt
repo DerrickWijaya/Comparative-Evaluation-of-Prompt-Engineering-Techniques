@@ -1,0 +1,42 @@
+Prompt
+
+1. Zero shot
+Answer the following biology question in max 100 words or fewer.
+
+Question: {{#context#}}
+
+2. role based
+You are a biology professor with expertise in human reproductive biology.
+
+Answer the following biology question in max 100 words or fewer. 
+Use precise scientific terminology appropriate for an undergraduate-level audience.
+
+question : {{#context#}}
+
+3. heuristic based
+Answer the following biology question in 100 words or fewer.
+
+Follow these guidelines:
+- Include only verified biological facts; do not speculate or generalize.
+- Present information in a logical, sequential order.
+- Avoid filler phrases, repetition, and unnecessary adjectives.
+- Use precise anatomical and biological terminology.
+- Every sentence must convey distinct factual information.
+
+Question: {{#context#}}
+
+4. cove
+You will answer in two stages.
+
+Stage 1 — Draft:
+Answer the following biology question in 100 words or fewer.
+
+Stage 2 — Verify:
+Generate 3–5 yes/no verification questions to check the factual accuracy of your draft
+(e.g., "Did I correctly state where fertilization occurs?").
+Answer each question. If any answer is "No," revise the relevant sentence.
+
+Output only the final, verified essay. Do not include the questions or 
+intermediate steps in your final answer.
+
+Question: {{#context#}}
